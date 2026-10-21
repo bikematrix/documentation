@@ -84,6 +84,12 @@ export const apiSidebar: SidebarConfig = [
           },
           {
             type: "doc",
+            id: "api-integration/endpoints/bike/get-bike-info",
+            label: "Retrieve bike info",
+            className: "api-method get",
+          },
+          {
+            type: "doc",
             id: "api-integration/endpoints/bike/get-bike-brand-product-categories",
             label: "Retrieve bike's product categories",
             className: "api-method get",

@@ -1,0 +1,69 @@
+---
+id: get-bike-info
+title: "Get Bike Info"
+description: "Get Bike Info"
+sidebar_label: "Get Bike Info"
+hide_title: true
+hide_table_of_contents: true
+api: eJztWMFu2zAM/ZVC52DpultuDdYFwbBhaLJdgsBgbMZWK0uaJGfNgvz7SLkNnLXoZOzSgy8xRL/HR1PWc8CDCFB6MVmJqbxHsR4JCw5qDOg4ehCaFmIiNnT3M+7FSEhNy58NOl74vMIaxOQgwt4yzgcndUl3tsbVECjSNLIQxyNlduit0R49468uL/lSoM+dtEEaTrto8hy9J3pudEAdYmZ8CGOrgIUPzxXN5g7zQBTrjEUXZJufC8644n/XNmrBt5gbV2TLCH5O0o1SsFEUC67BJ9LX2J5U9A9wEh6fKolwi1t0qPMeGsuqqTcapEqnzGso266l4acOdJHNP3YYkrarRNdtLoU+XIkzTpJEbQpU2Seopdqni3RZPWQWFvO+IsxJkvCpwNihhfyNiaW8liJJcI/g+uweH4qeG97vHM2caWxPhchJl+j7RnVISSLGyVJqUNk02XpeyvJLo8tuajrA2XVROLbD1/IgI198+Spw+D+1UA4oCsnWDOpbx1y3oDyORJCBsfHDMddbIyLDWiVzYNL4zpvBsgfLHix7sOzBst+uZcf/14NXD149ePXg1YNXv2GvPjLpfGIyw3DBiIsIoSOEoTJkBKLEaNoQKlqMCXbKwyMcunDFHYkvQHU/LNDt4n7Rr28V3r+75O2yxoca4jficST0t/RZYad2dKY3lKVx0TfbslaiW9Z6JCrS4PDhsAGP3506HjncDpt4GFVIzx0sTk2659Z3hlM7UA2rCp437fhzEBu+WpN2hVDQs3Gelnad52hDh9Wtdd3p5exmSd3/A6dTktw=
+sidebar_class_name: "get api-method"
+info_path: docs/api-endpoints/bikematrixserver
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get Bike Info"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/GetBikeInfo"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Get Bike Info
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"bikeKey","in":"query","schema":{"type":"string","format":"uuid"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Success","content":{"text/plain":{"schema":{"type":"object","properties":{"bike_Key":{"type":"string","format":"uuid"},"bike_Record_Type":{"type":"string","nullable":true},"bike_Name":{"type":"string","nullable":true},"bike_Variant":{"type":"string","nullable":true},"bike_Reference":{"type":"string","nullable":true},"bike_Thumbnail":{"type":"string","nullable":true},"bike_Images":{"type":"string","nullable":true},"bike_Brand_ID":{"type":"integer","format":"int32"},"bike_Brand":{"type":"string","nullable":true},"model_Family_ID":{"type":"integer","format":"int32"},"model_Family":{"type":"string","nullable":true},"model_Spec_ID":{"type":"integer","format":"int32"},"model_Spec":{"type":"string","nullable":true},"spec":{"type":"string","nullable":true},"bike_Size_ID":{"type":"integer","format":"int32","nullable":true},"bike_Size":{"type":"string","nullable":true},"year":{"type":"integer","format":"int32"},"bike_Type_ID":{"type":"integer","format":"int32"},"bike_Type":{"type":"string","nullable":true},"bike_Group_ID":{"type":"integer","format":"int32"},"bike_Group":{"type":"string","nullable":true},"bike_Family_ID":{"type":"integer","format":"int32"},"bike_Family":{"type":"string","nullable":true},"original_Bike_Key":{"type":"string","format":"uuid","nullable":true},"owner_Email_Address":{"type":"string","format":"email","nullable":true},"share_Bike_Key":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"title":"BikeInfo"}},"application/json":{"schema":{"type":"object","properties":{"bike_Key":{"type":"string","format":"uuid"},"bike_Record_Type":{"type":"string","nullable":true},"bike_Name":{"type":"string","nullable":true},"bike_Variant":{"type":"string","nullable":true},"bike_Reference":{"type":"string","nullable":true},"bike_Thumbnail":{"type":"string","nullable":true},"bike_Images":{"type":"string","nullable":true},"bike_Brand_ID":{"type":"integer","format":"int32"},"bike_Brand":{"type":"string","nullable":true},"model_Family_ID":{"type":"integer","format":"int32"},"model_Family":{"type":"string","nullable":true},"model_Spec_ID":{"type":"integer","format":"int32"},"model_Spec":{"type":"string","nullable":true},"spec":{"type":"string","nullable":true},"bike_Size_ID":{"type":"integer","format":"int32","nullable":true},"bike_Size":{"type":"string","nullable":true},"year":{"type":"integer","format":"int32"},"bike_Type_ID":{"type":"integer","format":"int32"},"bike_Type":{"type":"string","nullable":true},"bike_Group_ID":{"type":"integer","format":"int32"},"bike_Group":{"type":"string","nullable":true},"bike_Family_ID":{"type":"integer","format":"int32"},"bike_Family":{"type":"string","nullable":true},"original_Bike_Key":{"type":"string","format":"uuid","nullable":true},"owner_Email_Address":{"type":"string","format":"email","nullable":true},"share_Bike_Key":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"title":"BikeInfo"}},"text/json":{"schema":{"type":"object","properties":{"bike_Key":{"type":"string","format":"uuid"},"bike_Record_Type":{"type":"string","nullable":true},"bike_Name":{"type":"string","nullable":true},"bike_Variant":{"type":"string","nullable":true},"bike_Reference":{"type":"string","nullable":true},"bike_Thumbnail":{"type":"string","nullable":true},"bike_Images":{"type":"string","nullable":true},"bike_Brand_ID":{"type":"integer","format":"int32"},"bike_Brand":{"type":"string","nullable":true},"model_Family_ID":{"type":"integer","format":"int32"},"model_Family":{"type":"string","nullable":true},"model_Spec_ID":{"type":"integer","format":"int32"},"model_Spec":{"type":"string","nullable":true},"spec":{"type":"string","nullable":true},"bike_Size_ID":{"type":"integer","format":"int32","nullable":true},"bike_Size":{"type":"string","nullable":true},"year":{"type":"integer","format":"int32"},"bike_Type_ID":{"type":"integer","format":"int32"},"bike_Type":{"type":"string","nullable":true},"bike_Group_ID":{"type":"integer","format":"int32"},"bike_Group":{"type":"string","nullable":true},"bike_Family_ID":{"type":"integer","format":"int32"},"bike_Family":{"type":"string","nullable":true},"original_Bike_Key":{"type":"string","format":"uuid","nullable":true},"owner_Email_Address":{"type":"string","format":"email","nullable":true},"share_Bike_Key":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"title":"BikeInfo"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

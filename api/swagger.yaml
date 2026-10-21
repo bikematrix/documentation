@@ -490,6 +490,46 @@
         }
       }
     },
+    "/GetBikeInfo": {
+      "get": {
+        "summary": "Get Bike Info",
+        "tags": [
+          "Bike"
+        ],
+        "parameters": [
+          {
+            "name": "bikeKey",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BikeInfo"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BikeInfo"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BikeInfo"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/GetBikeBrandProductCategories":
         {
           "get":
@@ -1027,6 +1067,44 @@
                   "model_Spec": { "type": "string", "nullable": true },
                   "year":
                     { "type": "integer", "format": "int32", "nullable": true },
+                },
+              "additionalProperties": false,
+            },
+          "BikeInfo":
+            {
+              "type": "object",
+              "properties":
+                {
+                  "bike_Key": { "type": "string", "format": "uuid" },
+                  "bike_Record_Type": { "type": "string", "nullable": true },
+                  "bike_Name": { "type": "string", "nullable": true },
+                  "bike_Variant": { "type": "string", "nullable": true },
+                  "bike_Reference": { "type": "string", "nullable": true },
+                  "bike_Thumbnail": { "type": "string", "nullable": true },
+                  "bike_Images": { "type": "string", "nullable": true },
+                  "bike_Brand_ID": { "type": "integer", "format": "int32" },
+                  "bike_Brand": { "type": "string", "nullable": true },
+                  "model_Family_ID": { "type": "integer", "format": "int32" },
+                  "model_Family": { "type": "string", "nullable": true },
+                  "model_Spec_ID": { "type": "integer", "format": "int32" },
+                  "model_Spec": { "type": "string", "nullable": true },
+                  "spec": { "type": "string", "nullable": true },
+                  "bike_Size_ID":
+                    { "type": "integer", "format": "int32", "nullable": true },
+                  "bike_Size": { "type": "string", "nullable": true },
+                  "year": { "type": "integer", "format": "int32" },
+                  "bike_Type_ID": { "type": "integer", "format": "int32" },
+                  "bike_Type": { "type": "string", "nullable": true },
+                  "bike_Group_ID": { "type": "integer", "format": "int32" },
+                  "bike_Group": { "type": "string", "nullable": true },
+                  "bike_Family_ID": { "type": "integer", "format": "int32" },
+                  "bike_Family": { "type": "string", "nullable": true },
+                  "original_Bike_Key":
+                    { "type": "string", "format": "uuid", "nullable": true },
+                  "owner_Email_Address":
+                    { "type": "string", "format": "email", "nullable": true },
+                  "share_Bike_Key":
+                    { "type": "string", "format": "uuid", "nullable": true },
                 },
               "additionalProperties": false,
             },

@@ -85,8 +85,7 @@ This is an example of the **site-wide core configuration** for the SDK:
         "url": "/collections/brake-pads"
       }
     ],
-    "pageType": "collection"
-    ,
+    "pageType": "collection",
     "showBrowseCategoryButtons": true,
     "browseCompatibilityUrl": "/collections/compatibility"
   }
@@ -131,6 +130,7 @@ The following sections are for **web component specific configuration**:
 
       </TabItem>
     </Tabs>
+
   </div>
 </details>
 
@@ -163,6 +163,7 @@ The following sections are for **web component specific configuration**:
 
       </TabItem>
     </Tabs>
+
   </div>
 </details>
 
@@ -195,6 +196,7 @@ The following sections are for **web component specific configuration**:
 
       </TabItem>
     </Tabs>
+
   </div>
 </details>
 
@@ -240,16 +242,14 @@ The following sections are for **web component specific configuration**:
       "123": {
         "productUrl": "/product",
         "productTitle": "SRAM Large Disc Brake Pads",
-        "featuredImage":
-          "https://www.biketart.com/cdn/shop/files/HeavyDuteSintered.jpg?v=1714977245&width=1950",
+        "featuredImage": "https://www.biketart.com/cdn/shop/files/HeavyDuteSintered.jpg?v=1714977245&width=1950",
         "price": "$40.00",
         "skus": ["710845642012"]
       },
       "124": {
         "productUrl": "/product",
         "productTitle": "Jagwire Pro E-Bike Disc Pad - SRAM Code",
-        "featuredImage":
-          "https://www.biketart.com/cdn/shop/files/39869-pm.jpg?v=1692603872&width=750",
+        "featuredImage": "https://www.biketart.com/cdn/shop/files/39869-pm.jpg?v=1692603872&width=750",
         "price": "$34.00",
         "skus": ["4715910041895"]
       }
@@ -282,7 +282,7 @@ Note that **collectionUrl**, **compatiblityListCurrentPage**, **showCompatibleLi
 <script type="text/javascript">
 
   // fetch products for the current collection via your API
-  let collectionProducts = ... 
+  let collectionProducts = ...
 
   let updatedConfig = {
     products: collectionProducts,
@@ -294,10 +294,7 @@ Note that **collectionUrl**, **compatiblityListCurrentPage**, **showCompatibleLi
   scriptTag.textContent = JSON.stringify(updatedConfig)
   document.body.appendChild(scriptTag)
   window.BikeMatrix.updateCompatibleList(true)
-
 </script>
-
-
 ```
 
 Products can then be added to the config client-side, then calling the `updateCompatibleList()` method to show the compatible products. See the [Compatible List documentation](/docs/sdk-integration/web-components/compatibility-indicators/compatible-list) for more details.
@@ -313,19 +310,19 @@ Products can then be added to the config client-side, then calling the `updateCo
 
 These options are set for the entire site:
 
-| Option               | Type                                                          | Required | Description                                                                                                                          | Example                                                                                  |
-| -------------------- | ------------------------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| `apiUrl`             | string                                                        | Yes      | The BikeMatrix API endpoint URL.                                                                                                     | `"https://api.bikematrix.io/proxy/v3/"`                                                  |
-| `apiKey`             | string                                                        | Maybe    | Your BikeMatrix API key. See ['apiKey' and 'apiToken' explained](#apikey-and-apitoken-explained).                                  | `"ABCDEFGHIJKLMNOPQRSTUVWXYZ"`                                                           |
-| `apiToken`           | string                                                        | Maybe    | An HMAC signature for secure API requests. See ['apiKey' and 'apiToken' explained](#apikey-and-apitoken-explained).                | `"sitename|012345678912345|abcdefghijklmnopqrstuvwxyz="`                                 |
-| `categories`         | Array\<\{title: string, text_id: string, collection: string}> | Yes      | List of product categories. See ['categories' and 'collections' explained](#categories-and-collections-explained).                  | `[{"title": "Brake Pads", "text_id": "category_brakepads", "collection": "Brake pads"}]` |
-| `collections`        | Array\<\{title: string, handle: string, url: string}>         | Yes      | List of collections. See ['categories' and 'collections' explained](#categories-and-collections-explained).                         | `[{"title": "Brake pads", "handle": "brake-pads", "url": "/collections/brake-pads"}]`    |
-| `bikeSelectorBrands` | string                                                        | No       | Comma separated list of bike brand IDs to include. An empty string includes all bike brands. Default is an empty string.            | `""`                                                                                     |
-| `logLevel`           | `"none"` \| `"verbose"`                                       | No       | Logging verbosity level. Default is `"none"`.                                                                                        | `"verbose"`                                                                              |
-| `virtualWorkshop`    | boolean                                                       | No       | Enables the Virtual Workshop functionality.                                                                                          | `true`                                                                                   |
-| `pageType`           | `"collection"` \| `"product"` \| `"index"` \| `"search"`     | Yes      | The page type for the current page.                                                                                                  | `"collection"`                                                                           |
-| `showBrowseCategoryButtons`  | boolean | No | Show or hide the built-in Browse Category buttons. If false, you can use your own button or link by setting `browseCompatibilityUrl`. Default is `true`. v1.3.3+ | `true` |
-| `browseCompatibilityUrl`     | string  | No | URL to direct users to your own "Shop by Bike" or compatibility page. If set, and the showBrowseCategoryButtons is `true`, the built-in Browse Compatibility button will use this URL. v1.3.3+ | `"/collections/compatibility"` |
+| Option                      | Type                                                          | Required | Description                                                                                                                                                                                    | Example                                                                                  |
+| --------------------------- | ------------------------------------------------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | --------------- | ----------------------------- |
+| `apiUrl`                    | string                                                        | Yes      | The BikeMatrix API endpoint URL.                                                                                                                                                               | `"https://api.bikematrix.io/proxy/v3/"`                                                  |
+| `apiKey`                    | string                                                        | Maybe    | Your BikeMatrix API key. See ['apiKey' and 'apiToken' explained](#apikey-and-apitoken-explained).                                                                                              | `"ABCDEFGHIJKLMNOPQRSTUVWXYZ"`                                                           |
+| `apiToken`                  | string                                                        | Maybe    | An HMAC signature for secure API requests. See ['apiKey' and 'apiToken' explained](#apikey-and-apitoken-explained).                                                                            | `"sitename                                                                               | 012345678912345 | abcdefghijklmnopqrstuvwxyz="` |
+| `categories`                | Array\<\{title: string, text_id: string, collection: string}> | Yes      | List of product categories. See ['categories' and 'collections' explained](#categories-and-collections-explained).                                                                             | `[{"title": "Brake Pads", "text_id": "category_brakepads", "collection": "Brake pads"}]` |
+| `collections`               | Array\<\{title: string, handle: string, url: string}>         | Yes      | List of collections. See ['categories' and 'collections' explained](#categories-and-collections-explained).                                                                                    | `[{"title": "Brake pads", "handle": "brake-pads", "url": "/collections/brake-pads"}]`    |
+| `bikeSelectorBrands`        | string                                                        | No       | Comma separated list of bike brand IDs to include. An empty string includes all bike brands. Default is an empty string.                                                                       | `""`                                                                                     |
+| `logLevel`                  | `"none"` \| `"verbose"`                                       | No       | Logging verbosity level. Default is `"none"`.                                                                                                                                                  | `"verbose"`                                                                              |
+| `virtualWorkshop`           | boolean                                                       | No       | Enables the Virtual Workshop functionality.                                                                                                                                                    | `true`                                                                                   |
+| `pageType`                  | `"collection"` \| `"product"` \| `"index"` \| `"search"`      | Yes      | The page type for the current page.                                                                                                                                                            | `"collection"`                                                                           |
+| `showBrowseCategoryButtons` | boolean                                                       | No       | Show or hide the built-in Browse Category buttons. If false, you can use your own button or link by setting `browseCompatibilityUrl`. Default is `true`. v1.3.3+                               | `true`                                                                                   |
+| `browseCompatibilityUrl`    | string                                                        | No       | URL to direct users to your own "Shop by Bike" or compatibility page. If set, and the showBrowseCategoryButtons is `true`, the built-in Browse Compatibility button will use this URL. v1.3.3+ | `"/collections/compatibility"`                                                           |
 
 #### 'apiKey' and 'apiToken' explained
 
@@ -475,6 +472,11 @@ The `categories` array uses objects of the following structure:
     "title":"Rear Axle",
     "text_id":"category_rearaxle",
     "collection": "{{rearAxleCollectionTitle}}"
+  },
+   {
+    "title":"Shifter",
+    "text_id":"category_shifter",
+    "collection": "{{shifterCollectionTitle}}"
   }
 ]
 ```
@@ -495,30 +497,30 @@ These options are set on a per-page basis:
 
 These options are set on a per-page basis:
 
-| Option               | Type     | Required | Description                                                                                                       | Example                           |
-| -------------------- | -------- | -------- | ----------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| `productCollections` | string[] | Yes      | List of collections the product belongs to. Each value in the list should match a `handle` in `collections`.     | `["brake-pads", "brake-rotors"]` |
+| Option               | Type     | Required | Description                                                                                                  | Example                          |
+| -------------------- | -------- | -------- | ------------------------------------------------------------------------------------------------------------ | -------------------------------- |
+| `productCollections` | string[] | Yes      | List of collections the product belongs to. Each value in the list should match a `handle` in `collections`. | `["brake-pads", "brake-rotors"]` |
 
 #### Variant Selector Configuration
 
 These options are set on a per-page basis:
 
-| Option               | Type     | Required | Description                                                                                                       | Example                           |
-| -------------------- | -------- | -------- | ----------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| `productCollections` | string[] | Yes      | List of collections the product belongs to. Each value in the list should match a `handle` in `collections`.     | `["brake-pads", "brake-rotors"]` |
+| Option               | Type     | Required | Description                                                                                                  | Example                          |
+| -------------------- | -------- | -------- | ------------------------------------------------------------------------------------------------------------ | -------------------------------- |
+| `productCollections` | string[] | Yes      | List of collections the product belongs to. Each value in the list should match a `handle` in `collections`. | `["brake-pads", "brake-rotors"]` |
 
 #### Compatible List Configuration
 
 These options are set on a per-page basis:
 
-| Option                              | Type                          | Required | Description                                                                                                                             | Example                                                  |
-| ----------------------------------- | ----------------------------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| `currentCollectionHandle`           | string                        | Yes      | The collection handle of the current page. This must match a `handle` defined under `collections`.                                     | `"brake-pads"`                                           |
-| `products`                          | \{[key: string]: ProductInfo} | No       | Information for all products to check compatibility on. See the ['products' explained](#products-explained) section.                   | See ['products' explained](#products-explained) section. |
-| `collectionUrl`                     | string                        | No       | URL for the current collection, used to link back to the first page of the collection. Default is empty.                               | `"/collections/brake-pads"`                              |
+| Option                              | Type                          | Required | Description                                                                                                                           | Example                                                  |
+| ----------------------------------- | ----------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| `currentCollectionHandle`           | string                        | Yes      | The collection handle of the current page. This must match a `handle` defined under `collections`.                                    | `"brake-pads"`                                           |
+| `products`                          | \{[key: string]: ProductInfo} | No       | Information for all products to check compatibility on. See the ['products' explained](#products-explained) section.                  | See ['products' explained](#products-explained) section. |
+| `collectionUrl`                     | string                        | No       | URL for the current collection, used to link back to the first page of the collection. Default is empty.                              | `"/collections/brake-pads"`                              |
 | `compatiblityListCurrentPage`       | number                        | No       | Current page number of the collection. After page 1, the component links back to the first page for compatible results. Default is 0. | `1`                                                      |
-| `showCompatibleList`                | boolean                       | No       | Whether to show the Compatible List component. Default is `true`.                                                                       | `true`                                                   |
-| `delayCompatibleListInitialization` | boolean                       | No       | If `true`, delays Compatible List rendering until `updateCompatibleList()` is called.                                                  | `true`                                                   |
+| `showCompatibleList`                | boolean                       | No       | Whether to show the Compatible List component. Default is `true`.                                                                     | `true`                                                   |
+| `delayCompatibleListInitialization` | boolean                       | No       | If `true`, delays Compatible List rendering until `updateCompatibleList()` is called.                                                 | `true`                                                   |
 
 ##### 'products' explained
 

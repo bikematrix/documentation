@@ -34,6 +34,9 @@ BikeMatrix.getCurrentBike();
 
 // Update product result SKU
 BikeMatrix.updateSku(sku);
+
+// Add bike(s) to lounge using Bike Matrix ID(s)
+BikeMatrix.addBikes(bikeIds);
 ```
 
 ## SDK Method Integrations
@@ -43,8 +46,8 @@ The following are some integrations for common frameworks.
 ### React Snippet
 
 ```jsx
-import { useEffect } from "react";
-import BikeMatrix from "@bikematrix/web-components";
+import { useEffect } from 'react';
+import BikeMatrix from '@bikematrix/web-components';
 
 function BikeMatrixCore() {
   useEffect(() => {
@@ -60,8 +63,8 @@ function BikeMatrixCore() {
 
 ```html
 <script setup>
-  import { onMounted, onBeforeUnmount } from "vue";
-  import BikeMatrix from "@bikematrix/web-components";
+  import { onMounted, onBeforeUnmount } from 'vue';
+  import BikeMatrix from '@bikematrix/web-components';
 
   onMounted(() => {
     BikeMatrix.init();
@@ -91,7 +94,7 @@ BikeMatrix.reload();
 ```javascript
 // After switching between collections
 BikeMatrix.updateConfig({
-  currentCollectionHandle: "new-collection",
+  currentCollectionHandle: 'new-collection',
   products: {
     // Updated collection products
   },
@@ -107,3 +110,7 @@ function onSelectVariant(sku) {
   BikeMatrix.updateSku(sku);
 }
 ```
+
+### Adding bikes to the Bike Lounge with `addBikes`
+
+Full documentation for this method can be found [here](/docs/sdk-integration/add-bikes.md)
